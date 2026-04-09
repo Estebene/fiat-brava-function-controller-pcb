@@ -1197,6 +1197,137 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint_2Pole"
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 1.524 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint_2Pole"
+				(at 0 -1.778 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "2-polar test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_2Pole_0_1"
+				(circle
+					(center -1.778 0)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.778 0)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -6185,6 +6316,12 @@
 		(uuid "c1e45853-fbdd-482c-9565-4c2c39d1ea82")
 	)
 	(junction
+		(at 45.72 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0358bc7b-29d2-4125-b715-bc6e800c0368")
+	)
+	(junction
 		(at 24.13 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6207,6 +6344,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ed9e1ff-556d-4e73-8fe3-d2434904ed66")
+	)
+	(junction
+		(at 40.64 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ee3fe1e-1364-467c-8040-282e2a0c2eb4")
 	)
 	(junction
 		(at 218.44 149.86)
@@ -6251,12 +6394,6 @@
 		(uuid "47b3a134-03a4-4ae9-9321-485554ae1dc9")
 	)
 	(junction
-		(at 48.26 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4ea69bd1-260d-445e-b631-1d8c02263762")
-	)
-	(junction
 		(at 134.62 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6273,6 +6410,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e59a2bb-345a-4331-aa87-010121016369")
+	)
+	(junction
+		(at 48.26 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e97883a-0088-4eed-a300-6591be2e7ac4")
 	)
 	(junction
 		(at 102.87 31.75)
@@ -6365,6 +6508,12 @@
 		(uuid "b4e5633d-67b7-404f-83b5-c4f9527eaef1")
 	)
 	(junction
+		(at 41.91 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd56d286-2b21-4fe2-8b07-a2e9ff872b83")
+	)
+	(junction
 		(at 171.45 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6419,12 +6568,6 @@
 		(uuid "df20a05c-cca4-4755-bf55-bf7307668048")
 	)
 	(junction
-		(at 130.81 215.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e81533ef-6227-4308-8c4f-cde0ec2b0435")
-	)
-	(junction
 		(at 92.71 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6437,12 +6580,6 @@
 		(uuid "eb5fd32b-40bc-4837-8aeb-bf7bbd298504")
 	)
 	(junction
-		(at 45.72 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb9ca39b-a02c-4bed-9635-958d6610f83d")
-	)
-	(junction
 		(at 105.41 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6453,6 +6590,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f26d1cbc-bd17-47e6-a405-0320c5821734")
+	)
+	(junction
+		(at 130.81 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fcca6e93-5584-425f-b480-2869ee5791d0")
 	)
 	(junction
 		(at 69.85 147.32)
@@ -6481,10 +6624,6 @@
 		(uuid "3ad1a0c9-cfdb-408d-8ce2-8642d2c09ead")
 	)
 	(no_connect
-		(at 50.8 36.83)
-		(uuid "3e3488f1-bfba-41bb-ae36-0aa4c73788fb")
-	)
-	(no_connect
 		(at 278.13 46.99)
 		(uuid "438e4c81-9aaa-4005-8e73-a755460e2b87")
 	)
@@ -6509,10 +6648,6 @@
 		(uuid "6400b504-2382-409f-8be0-41a508651457")
 	)
 	(no_connect
-		(at 53.34 77.47)
-		(uuid "6818fb51-7502-43b1-8093-1a90bf062e5a")
-	)
-	(no_connect
 		(at 158.75 88.9)
 		(uuid "80f5c0ee-2a4a-4805-8790-e639b8ee9adf")
 	)
@@ -6521,30 +6656,12 @@
 		(uuid "8ccc17be-b30c-46c8-816c-57b6a96ca2ab")
 	)
 	(no_connect
-		(at 73.66 80.01)
-		(uuid "a1c1c093-cee8-4e12-9bcf-a9e87d3ee529")
-	)
-	(no_connect
-		(at 71.12 39.37)
-		(uuid "ba4432fc-7a98-4c6e-8dfa-152084b295b2")
-	)
-	(no_connect
 		(at 158.75 99.06)
 		(uuid "de7b056a-58eb-42b4-8357-25aec6b85ed8")
 	)
 	(no_connect
 		(at 158.75 93.98)
 		(uuid "f7c42701-6823-466b-af38-ca13feb8961c")
-	)
-	(wire
-		(pts
-			(xy 248.92 143.51) (xy 248.92 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00929bb7-612f-4ca1-8fb2-19f6f41f4ac8")
 	)
 	(wire
 		(pts
@@ -6565,6 +6682,26 @@
 			(type default)
 		)
 		(uuid "02a7e50a-4fcf-4ab7-870f-65c8f7bac129")
+	)
+	(wire
+		(pts
+			(xy 74.93 80.01) (xy 74.93 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03f87fbe-3d54-45d1-ab1a-d0c993e35b50")
+	)
+	(wire
+		(pts
+			(xy 257.81 242.57) (xy 257.81 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05bb66b5-bfc0-4b54-950c-4f93c512f612")
 	)
 	(wire
 		(pts
@@ -6595,6 +6732,16 @@
 			(type default)
 		)
 		(uuid "0769e267-e358-4eab-a2e3-bcb388e786a1")
+	)
+	(wire
+		(pts
+			(xy 50.8 77.47) (xy 50.8 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ac67e91-9426-401c-80ad-75424db974c8")
 	)
 	(wire
 		(pts
@@ -6658,7 +6805,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 39.37) (xy 50.8 39.37)
+			(xy 45.72 43.18) (xy 50.8 43.18)
 		)
 		(stroke
 			(width 0)
@@ -6685,6 +6832,16 @@
 			(type default)
 		)
 		(uuid "121d3a73-aaf4-4164-98da-2e8f04260da1")
+	)
+	(wire
+		(pts
+			(xy 41.91 72.39) (xy 53.34 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "126fdf57-3733-4336-bd00-c2de58abb3f3")
 	)
 	(wire
 		(pts
@@ -6758,16 +6915,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 215.9) (xy 262.89 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16d72bc0-59ff-4366-bac0-d0f1b8527690")
-	)
-	(wire
-		(pts
 			(xy 367.03 170.18) (xy 367.03 167.64)
 		)
 		(stroke
@@ -6775,16 +6922,6 @@
 			(type default)
 		)
 		(uuid "177a6369-e69f-40c8-93e6-13f4ab2e1af3")
-	)
-	(wire
-		(pts
-			(xy 234.95 157.48) (xy 234.95 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18cbd7ac-ec71-4d49-9d54-b611699ad267")
 	)
 	(wire
 		(pts
@@ -6838,16 +6975,6 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 85.09) (xy 48.26 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d1897e4-55b3-4497-9198-076d1f955771")
-	)
-	(wire
-		(pts
 			(xy 189.23 237.49) (xy 199.39 237.49)
 		)
 		(stroke
@@ -6855,6 +6982,16 @@
 			(type default)
 		)
 		(uuid "1dd1a8d1-9ebb-4cfb-9f84-e7f2c17c7071")
+	)
+	(wire
+		(pts
+			(xy 53.34 80.01) (xy 53.34 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ed7bfff-2bfd-45d5-ae90-618c23f0e2c1")
 	)
 	(wire
 		(pts
@@ -6878,16 +7015,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 191.77) (xy 238.76 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2055414b-1456-43a2-b6c0-97c68df39209")
-	)
-	(wire
-		(pts
 			(xy 171.45 215.9) (xy 176.53 215.9)
 		)
 		(stroke
@@ -6905,16 +7032,6 @@
 			(type default)
 		)
 		(uuid "214cc2be-6a67-4b3e-ad9f-d237caec354f")
-	)
-	(wire
-		(pts
-			(xy 250.19 232.41) (xy 262.89 232.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "223ae841-9bbd-4780-91e3-3d57daaafc73")
 	)
 	(wire
 		(pts
@@ -7018,6 +7135,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 154.94) (xy 238.76 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27a82eaa-b13b-411b-ab80-34fd6c2ed165")
+	)
+	(wire
+		(pts
 			(xy 124.46 22.86) (xy 134.62 22.86)
 		)
 		(stroke
@@ -7068,6 +7195,16 @@
 	)
 	(wire
 		(pts
+			(xy 257.81 194.31) (xy 257.81 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bbc02ec-339c-4960-904e-703406d2d36b")
+	)
+	(wire
+		(pts
 			(xy 361.95 142.24) (xy 367.03 142.24)
 		)
 		(stroke
@@ -7108,7 +7245,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 44.45) (xy 45.72 39.37)
+			(xy 45.72 44.45) (xy 45.72 43.18)
 		)
 		(stroke
 			(width 0)
@@ -7138,6 +7275,26 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 208.28) (xy 236.22 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30768c9a-6489-485a-81b1-241c0e08de7d")
+	)
+	(wire
+		(pts
+			(xy 247.65 265.43) (xy 247.65 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30906b77-86f3-4ee3-a2b4-731db0ec7340")
+	)
+	(wire
+		(pts
 			(xy 90.17 39.37) (xy 90.17 41.91)
 		)
 		(stroke
@@ -7155,16 +7312,6 @@
 			(type default)
 		)
 		(uuid "33e9c2ed-a8cd-43bc-b05e-c83350cdf51f")
-	)
-	(wire
-		(pts
-			(xy 232.41 240.03) (xy 232.41 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35a919e2-3673-49cf-abd4-f7f74fa8e0cb")
 	)
 	(wire
 		(pts
@@ -7278,6 +7425,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 161.29) (xy 243.84 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45f7dab0-88e3-47b2-846a-9152ed513af5")
+	)
+	(wire
+		(pts
 			(xy 172.72 160.02) (xy 232.41 160.02)
 		)
 		(stroke
@@ -7288,7 +7445,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 157.48) (xy 234.95 157.48)
+			(xy 184.15 157.48) (xy 236.22 157.48)
 		)
 		(stroke
 			(width 0)
@@ -7318,7 +7475,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 31.75) (xy 50.8 31.75)
+			(xy 19.05 31.75) (xy 40.64 31.75)
 		)
 		(stroke
 			(width 0)
@@ -7335,6 +7492,16 @@
 			(type default)
 		)
 		(uuid "4bd1f8cb-554e-4ee4-8566-8bda4ad5cce8")
+	)
+	(wire
+		(pts
+			(xy 236.22 208.28) (xy 236.22 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d2ffc36-1486-4447-8600-32d446e116a7")
 	)
 	(wire
 		(pts
@@ -7418,13 +7585,43 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 80.01) (xy 48.26 80.01)
+			(xy 50.8 43.18) (xy 50.8 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52b3fb5a-9978-4abf-9f07-3e1a4bb068bc")
+	)
+	(wire
+		(pts
+			(xy 261.62 161.29) (xy 243.84 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54215732-c766-42bc-a60d-3567f8421b5a")
+	)
+	(wire
+		(pts
+			(xy 36.83 85.09) (xy 48.26 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5428dc87-1cca-4859-a2f1-54a940dc494b")
+	)
+	(wire
+		(pts
+			(xy 257.81 191.77) (xy 261.62 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56164118-1674-4d4b-8a5c-08665b48a8d9")
 	)
 	(wire
 		(pts
@@ -7518,6 +7715,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 184.15) (xy 238.76 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60c8d2f4-65d2-4527-aa5e-bb72b38e1fb5")
+	)
+	(wire
+		(pts
 			(xy 280.67 163.83) (xy 276.86 163.83)
 		)
 		(stroke
@@ -7558,16 +7765,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 168.91) (xy 243.84 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6621888a-cd77-4bef-9cd9-9f53e473db3f")
-	)
-	(wire
-		(pts
 			(xy 133.35 275.59) (xy 152.4 275.59)
 		)
 		(stroke
@@ -7575,6 +7772,16 @@
 			(type default)
 		)
 		(uuid "6654becd-22a2-499f-937d-b52f6ad965d3")
+	)
+	(wire
+		(pts
+			(xy 261.62 168.91) (xy 257.81 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66f21eaf-b43b-4d3d-9f8a-f7308755c49a")
 	)
 	(wire
 		(pts
@@ -7608,6 +7815,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 80.01) (xy 41.91 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ab4d126-c703-487b-8f73-b09cf7baa9f5")
+	)
+	(wire
+		(pts
 			(xy 181.61 247.65) (xy 181.61 250.19)
 		)
 		(stroke
@@ -7638,6 +7855,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 85.09) (xy 53.34 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c8209f3-0a4e-44c7-943e-631b4b7f1e11")
+	)
+	(wire
+		(pts
 			(xy 278.13 64.77) (xy 299.72 64.77)
 		)
 		(stroke
@@ -7645,6 +7872,16 @@
 			(type default)
 		)
 		(uuid "70376c10-d3f2-414d-bae0-e752a104cb39")
+	)
+	(wire
+		(pts
+			(xy 261.62 143.51) (xy 257.81 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70431651-4190-456b-93f6-96056d3eb309")
 	)
 	(wire
 		(pts
@@ -7665,16 +7902,6 @@
 			(type default)
 		)
 		(uuid "7144c165-80f3-4cbd-afa9-bcebc08d5e6c")
-	)
-	(wire
-		(pts
-			(xy 232.41 240.03) (xy 262.89 240.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72e861d5-8d2e-43a1-8889-0d2738b08296")
 	)
 	(wire
 		(pts
@@ -7788,16 +8015,6 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 80.01) (xy 53.34 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7eed7b44-d3c4-4dae-bf9f-555a7ae0702a")
-	)
-	(wire
-		(pts
 			(xy 278.13 208.28) (xy 298.45 208.28)
 		)
 		(stroke
@@ -7805,6 +8022,16 @@
 			(type default)
 		)
 		(uuid "8048e359-2782-4490-9a42-361f19af25c8")
+	)
+	(wire
+		(pts
+			(xy 232.41 232.41) (xy 232.41 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8073180f-48c8-4e1f-a51d-e8c2c43c3cbc")
 	)
 	(wire
 		(pts
@@ -7838,23 +8065,13 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 72.39) (xy 53.34 72.39)
+			(xy 27.94 72.39) (xy 41.91 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "855bbbc5-f569-4a2b-987a-694165cbe2a5")
-	)
-	(wire
-		(pts
-			(xy 250.19 205.74) (xy 250.19 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85fe506f-df24-4634-a566-b0560cbd271a")
 	)
 	(wire
 		(pts
@@ -7908,6 +8125,26 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 262.89) (xy 245.11 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87db69d5-5b6a-4c8b-bcca-27f53d9bff47")
+	)
+	(wire
+		(pts
+			(xy 248.92 135.89) (xy 261.62 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "884bbc8e-b30c-491a-ad96-40c85e7aef25")
+	)
+	(wire
+		(pts
 			(xy 276.86 135.89) (xy 293.37 135.89)
 		)
 		(stroke
@@ -7928,16 +8165,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 168.91) (xy 261.62 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88da755a-8f11-4036-907f-63cfe8d0c114")
-	)
-	(wire
-		(pts
 			(xy 158.75 104.14) (xy 158.75 106.68)
 		)
 		(stroke
@@ -7945,6 +8172,26 @@
 			(type default)
 		)
 		(uuid "88fd6cf2-d28a-4f8a-95db-b601a95c8388")
+	)
+	(wire
+		(pts
+			(xy 71.12 39.37) (xy 73.66 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b5c0db8-3f4a-4316-89d9-52a3d4744944")
+	)
+	(wire
+		(pts
+			(xy 48.26 36.83) (xy 48.26 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b77bef7-c1ea-4bc8-b116-653180936db1")
 	)
 	(wire
 		(pts
@@ -7965,6 +8212,16 @@
 			(type default)
 		)
 		(uuid "8d6fa5c4-0b38-4f0c-843a-32415ac1c195")
+	)
+	(wire
+		(pts
+			(xy 248.92 135.89) (xy 248.92 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dbee56a-9b47-4500-8be1-2b7ed9f2dabd")
 	)
 	(wire
 		(pts
@@ -7995,16 +8252,6 @@
 			(type default)
 		)
 		(uuid "8f184b6e-d145-4113-a52d-19f205e7d706")
-	)
-	(wire
-		(pts
-			(xy 248.92 143.51) (xy 261.62 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fb4b9a1-3ff9-4c4d-b86d-1f8d175372fa")
 	)
 	(wire
 		(pts
@@ -8058,6 +8305,26 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 36.83) (xy 48.26 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9515432d-b1a3-4b9e-8ecb-64ee017411f4")
+	)
+	(wire
+		(pts
+			(xy 129.54 215.9) (xy 130.81 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95924655-952f-4b2f-b5bb-db394f623fac")
+	)
+	(wire
+		(pts
 			(xy 158.75 76.2) (xy 158.75 72.39)
 		)
 		(stroke
@@ -8065,6 +8332,16 @@
 			(type default)
 		)
 		(uuid "95bf226d-af3d-4f1a-a6b9-b019d237d2d3")
+	)
+	(wire
+		(pts
+			(xy 53.34 77.47) (xy 50.8 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96f6fd4a-0c6f-49a9-befd-425af3a5153a")
 	)
 	(wire
 		(pts
@@ -8115,6 +8392,26 @@
 			(type default)
 		)
 		(uuid "980ec5b3-24a0-4486-a030-0133d9dd8683")
+	)
+	(wire
+		(pts
+			(xy 257.81 215.9) (xy 257.81 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b57974d-594f-40a7-b1fd-3ff65d8fca14")
+	)
+	(wire
+		(pts
+			(xy 257.81 240.03) (xy 262.89 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b6341bb-d75a-496c-8e49-463247c6ce6c")
 	)
 	(wire
 		(pts
@@ -8188,6 +8485,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 232.41) (xy 232.41 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a237e20c-bc78-422b-aa05-172ea97cf2fa")
+	)
+	(wire
+		(pts
 			(xy 133.35 262.89) (xy 152.4 262.89)
 		)
 		(stroke
@@ -8215,16 +8522,6 @@
 			(type default)
 		)
 		(uuid "a5c4f3bc-76fc-43d7-b411-de9409da8ed6")
-	)
-	(wire
-		(pts
-			(xy 248.92 135.89) (xy 261.62 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a85fe21e-eebf-4704-b0f5-07972da760d5")
 	)
 	(wire
 		(pts
@@ -8358,16 +8655,6 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 133.35) (xy 248.92 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3fb084e-1885-4135-9574-2fd7d4dfb089")
-	)
-	(wire
-		(pts
 			(xy 134.62 31.75) (xy 134.62 30.48)
 		)
 		(stroke
@@ -8385,16 +8672,6 @@
 			(type default)
 		)
 		(uuid "b54c6c2c-2d2b-40d8-80f1-c3700888758e")
-	)
-	(wire
-		(pts
-			(xy 248.92 161.29) (xy 261.62 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5d9518a-20a6-45d6-9c85-7fe93d742e83")
 	)
 	(wire
 		(pts
@@ -8468,6 +8745,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 265.43) (xy 232.41 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc69a9db-d8aa-4818-b382-2a12cb427766")
+	)
+	(wire
+		(pts
 			(xy 68.58 113.03) (xy 74.93 113.03)
 		)
 		(stroke
@@ -8508,6 +8795,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 81.28) (xy 41.91 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c161feba-d13d-4482-86bb-de08e28009d9")
+	)
+	(wire
+		(pts
 			(xy 15.24 26.67) (xy 15.24 31.75)
 		)
 		(stroke
@@ -8515,6 +8812,16 @@
 			(type default)
 		)
 		(uuid "c189f834-e029-4803-a848-661290df7f82")
+	)
+	(wire
+		(pts
+			(xy 73.66 39.37) (xy 73.66 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c20851d3-e4ee-4ab4-8962-4c37092798fe")
 	)
 	(wire
 		(pts
@@ -8548,16 +8855,6 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 184.15) (xy 261.62 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c48d765c-dac1-4ba8-b5b7-db030c3b7ef8")
-	)
-	(wire
-		(pts
 			(xy 71.12 269.24) (xy 71.12 262.89)
 		)
 		(stroke
@@ -8578,6 +8875,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 215.9) (xy 257.81 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7d44d60-f71a-4424-8ef1-649c33b84172")
+	)
+	(wire
+		(pts
 			(xy 181.61 223.52) (xy 181.61 227.33)
 		)
 		(stroke
@@ -8585,6 +8892,16 @@
 			(type default)
 		)
 		(uuid "c7f74879-42a9-4388-a70d-cedcc23830cb")
+	)
+	(wire
+		(pts
+			(xy 40.64 31.75) (xy 50.8 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c857b23c-4c14-4fed-889b-74e436478864")
 	)
 	(wire
 		(pts
@@ -8618,13 +8935,13 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 229.87) (xy 250.19 232.41)
+			(xy 73.66 52.07) (xy 73.66 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cd9ce625-5b20-4bc3-847e-45b9b9ee6f9f")
+		(uuid "cdbf7cb2-c28f-486d-adee-f8d88fa4284b")
 	)
 	(wire
 		(pts
@@ -8678,16 +8995,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 215.9) (xy 129.54 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d27ae0ba-1f03-49b1-9879-4154eb90d1ad")
-	)
-	(wire
-		(pts
 			(xy 92.71 93.98) (xy 92.71 92.71)
 		)
 		(stroke
@@ -8708,13 +9015,23 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 181.61) (xy 248.92 184.15)
+			(xy 74.93 93.98) (xy 74.93 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d7177ffb-f4eb-4fef-9fdc-8ba2c5a2f26a")
+		(uuid "d70deddf-0655-4ea2-9a7f-8d4473ec81a7")
+	)
+	(wire
+		(pts
+			(xy 73.66 80.01) (xy 74.93 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d826f273-13f9-4316-8154-518e83989ce4")
 	)
 	(wire
 		(pts
@@ -8725,16 +9042,6 @@
 			(type default)
 		)
 		(uuid "da385be9-d292-4cea-84af-3e0cc9b96473")
-	)
-	(wire
-		(pts
-			(xy 238.76 191.77) (xy 261.62 191.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da64d559-4375-469f-baf3-9777a89bf117")
 	)
 	(wire
 		(pts
@@ -8785,6 +9092,16 @@
 			(type default)
 		)
 		(uuid "dbed4015-8a7c-42a8-8d17-77ae5bf501f0")
+	)
+	(wire
+		(pts
+			(xy 48.26 39.37) (xy 40.64 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcb0409d-c6eb-4ebc-b1d0-3c80d4122384")
 	)
 	(wire
 		(pts
@@ -8998,6 +9315,16 @@
 	)
 	(wire
 		(pts
+			(xy 257.81 143.51) (xy 257.81 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0ce09a3-c82d-43fa-a5f3-7db451f81bc5")
+	)
+	(wire
+		(pts
 			(xy 278.13 102.87) (xy 278.13 105.41)
 		)
 		(stroke
@@ -9008,13 +9335,13 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 158.75) (xy 248.92 161.29)
+			(xy 232.41 262.89) (xy 234.95 262.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f237aadf-bb0b-43a6-887d-7c268d91e9ec")
+		(uuid "f25c42d7-4be4-4e4e-aa11-1e121644adf2")
 	)
 	(wire
 		(pts
@@ -9028,16 +9355,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 208.28) (xy 262.89 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f349ab25-1ca8-4b44-b333-dbdce77e2b82")
-	)
-	(wire
-		(pts
 			(xy 218.44 149.86) (xy 218.44 163.83)
 		)
 		(stroke
@@ -9048,7 +9365,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 39.37) (xy 45.72 39.37)
+			(xy 27.94 43.18) (xy 45.72 43.18)
 		)
 		(stroke
 			(width 0)
@@ -9105,6 +9422,16 @@
 			(type default)
 		)
 		(uuid "f9ea86fd-73a7-4aa9-8e1e-b583224467fa")
+	)
+	(wire
+		(pts
+			(xy 257.81 168.91) (xy 257.81 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb148dd6-a90c-4648-af33-84570cfb25bd")
 	)
 	(wire
 		(pts
@@ -9397,7 +9724,7 @@
 		(uuid "5a16ef0c-32ae-48ed-9a21-286cb7b9109f")
 	)
 	(label "DISPLAY_EN"
-		(at 38.1 80.01 0)
+		(at 36.83 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9557,7 +9884,7 @@
 		(uuid "c52b56a9-b682-46b2-845f-738c8eca4f88")
 	)
 	(label "RASPBERRY_PI_EN"
-		(at 27.94 39.37 0)
+		(at 27.94 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9768,6 +10095,76 @@
 			(project ""
 				(path "/b263079f-79c0-4374-963a-f897357b3976"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 73.66 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04dd0bf7-633f-495c-9fa7-c1ef88ec414f")
+		(property "Reference" "R25"
+			(at 76.2 46.9899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100"
+			(at 76.2 49.5299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 71.882 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 73.66 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 73.66 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1a585461-66bd-4d0f-99ae-51ebb51258ce")
+		)
+		(pin "1"
+			(uuid "ff66f176-4caf-454d-9f67-92b47b05dc65")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -11528,72 +11925,6 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 250.19 229.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "23b48d87-ef87-475f-b079-0df1148fea18")
-		(property "Reference" "#PWR049"
-			(at 250.19 233.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 250.19 224.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 250.19 229.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 229.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 250.19 229.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "13bee9d4-3ceb-41b3-b25e-2a6f495e064d")
-		)
-		(instances
-			(project "BravaController"
-				(path "/b263079f-79c0-4374-963a-f897357b3976"
-					(reference "#PWR049")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
 		(at 15.24 26.67 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12870,6 +13201,73 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 257.81 194.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "45658a39-e099-450a-b49f-6543d6399605")
+		(property "Reference" "#PWR044"
+			(at 257.81 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 257.81 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 257.81 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c5a1dc41-683a-4f17-8f3a-c1fdfb07d4f1")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 158.75 109.22 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13223,72 +13621,6 @@
 			(project ""
 				(path "/b263079f-79c0-4374-963a-f897357b3976"
 					(reference "U7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 248.92 181.61 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "57873b00-e5e3-4e45-854e-60bc9581ea44")
-		(property "Reference" "#PWR044"
-			(at 248.92 185.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 248.92 176.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 248.92 181.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 181.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 248.92 181.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "928b2222-b72e-43ee-a833-b8a17c179cac")
-		)
-		(instances
-			(project "BravaController"
-				(path "/b263079f-79c0-4374-963a-f897357b3976"
-					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -13805,6 +14137,73 @@
 			(project "BravaController"
 				(path "/b263079f-79c0-4374-963a-f897357b3976"
 					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 257.81 218.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5e558794-60c1-40b1-bdfe-cc4315ca1cc7")
+		(property "Reference" "#PWR047"
+			(at 257.81 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 257.81 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 257.81 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cd066b9a-a447-4a29-aabe-3e00fac2027b")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -15458,6 +15857,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 257.81 170.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "808b2e12-770a-4918-a18c-257900948ff3")
+		(property "Reference" "#PWR040"
+			(at 257.81 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 257.81 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 257.81 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bd4f7517-256f-4a7d-bb68-2e1b3a486c1d")
+		)
+		(instances
+			(project ""
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "USB4085-GF-A_REVB:USB4085-GF-A_REVB")
 		(at 168.91 91.44 0)
 		(unit 1)
@@ -15846,6 +16312,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 40.64 35.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "864a6247-1c8c-485b-a2a4-4861525395be")
+		(property "Reference" "R23"
+			(at 43.18 34.2899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 43.18 36.8299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 38.862 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 40.64 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 40.64 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3f909c0d-6819-4bda-a8ba-ac4acd445c6c")
+		)
+		(pin "2"
+			(uuid "6b5c7b25-d0f0-47a5-a619-62c99e498e5f")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 375.92 48.26 0)
 		(unit 1)
@@ -16186,17 +16722,17 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 248.92 133.35 0)
+		(lib_id "power:GND")
+		(at 74.93 96.52 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8e0708a8-9d13-4ad0-af43-ea04149d7b5c")
-		(property "Reference" "#PWR040"
-			(at 248.92 137.16 0)
+		(uuid "8fd7ecb6-89d5-47ab-b020-60c7ec6ee856")
+		(property "Reference" "#PWR071"
+			(at 74.93 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16204,16 +16740,17 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 248.92 128.27 0)
+		(property "Value" "GND"
+			(at 74.93 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 248.92 133.35 0)
+			(at 74.93 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16222,7 +16759,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 133.35 0)
+			(at 74.93 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16230,8 +16767,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 248.92 133.35 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16240,12 +16777,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e5fe0915-25c6-4829-9538-65adcdba38b2")
+			(uuid "67a4b849-b334-4263-a580-76bec9e46500")
 		)
 		(instances
 			(project "BravaController"
 				(path "/b263079f-79c0-4374-963a-f897357b3976"
-					(reference "#PWR040")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -16647,17 +17184,15 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 124.46 215.9 0)
-		(mirror y)
+		(at 124.46 218.44 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "961b91f5-d2da-4c23-884b-adbebcd2886e")
 		(property "Reference" "J8"
-			(at 125.095 210.82 0)
+			(at 125.095 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16665,7 +17200,7 @@
 			)
 		)
 		(property "Value" "XT60"
-			(at 125.095 213.36 0)
+			(at 125.095 220.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16673,7 +17208,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
-			(at 124.46 215.9 0)
+			(at 124.46 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16682,7 +17217,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 124.46 215.9 0)
+			(at 124.46 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16691,7 +17226,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 124.46 215.9 0)
+			(at 124.46 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16709,72 +17244,6 @@
 			(project ""
 				(path "/b263079f-79c0-4374-963a-f897357b3976"
 					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 250.19 205.74 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9736b5f8-01d7-4428-8816-25c110185a28")
-		(property "Reference" "#PWR047"
-			(at 250.19 209.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 250.19 200.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 250.19 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 250.19 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "662a322b-6635-453a-b127-ed5a57e37e2c")
-		)
-		(instances
-			(project "BravaController"
-				(path "/b263079f-79c0-4374-963a-f897357b3976"
-					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -17135,6 +17604,73 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 257.81 146.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ec3b470-6bcf-4ebf-bba4-489db662bab6")
+		(property "Reference" "#PWR042"
+			(at 257.81 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 257.81 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 257.81 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cf502593-4adf-4e7c-92ce-832beb1663e6")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 367.03 147.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17473,6 +18009,73 @@
 			(project "BravaController"
 				(path "/b263079f-79c0-4374-963a-f897357b3976"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 257.81 242.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3807952-4830-4ec9-a82c-504afad335a2")
+		(property "Reference" "#PWR049"
+			(at 257.81 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 257.81 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 257.81 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cb964ec4-81f2-4dce-900c-1b84251509c4")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -18663,6 +19266,140 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 232.41 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b5db20f4-6da0-43d1-8639-c2aff1b7eea2")
+		(property "Reference" "#PWR072"
+			(at 232.41 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 232.41 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 265.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 265.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 232.41 265.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "948a0a1b-51d9-4b1d-a745-b80451d189e3")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 73.66 54.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b7e20210-58b1-425e-b908-9b3afabb5730")
+		(property "Reference" "#PWR070"
+			(at 73.66 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 73.66 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "92fc312a-77a9-4ffd-be5a-fd3c5888baec")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 124.46 26.67 0)
 		(unit 1)
@@ -18860,6 +19597,74 @@
 			(project ""
 				(path "/b263079f-79c0-4374-963a-f897357b3976"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_2Pole")
+		(at 240.03 262.89 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bea336df-2b6c-4e9f-9e06-30434bc7a164")
+		(property "Reference" "TP1"
+			(at 240.03 257.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint_2Pole"
+			(at 240.03 260.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+			(at 240.03 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 240.03 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "2-polar test point"
+			(at 240.03 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "01af032d-48e5-47ff-b865-8d49fddb954c")
+		)
+		(pin "2"
+			(uuid "816414ce-c935-412f-9aa2-a2cfc4e1a82d")
+		)
+		(instances
+			(project ""
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -19066,6 +19871,76 @@
 			(project "BravaController"
 				(path "/b263079f-79c0-4374-963a-f897357b3976"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 41.91 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5b3ed3e-d4b7-42e0-b4d4-dfd36045fa45")
+		(property "Reference" "R24"
+			(at 44.45 74.9299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 44.45 77.4699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 40.132 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 41.91 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 41.91 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "13cc6c6b-e4c3-466c-aa73-7446e543fe19")
+		)
+		(pin "2"
+			(uuid "59ed5cef-e28b-4204-ad0c-fdd7146a067e")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -19661,6 +20536,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 74.93 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d91e37ed-fd7b-456b-b0c9-5b1843a0fd76")
+		(property "Reference" "R26"
+			(at 77.47 88.8999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100"
+			(at 77.47 91.4399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 73.152 90.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 74.93 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 74.93 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f1dfa260-fd6b-49ae-90cc-e511b84602ed")
+		)
+		(pin "1"
+			(uuid "96933548-014c-4b77-9f79-e29020c3ed50")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xx:74AHCT125")
 		(at 340.36 162.56 0)
 		(unit 3)
@@ -19826,72 +20771,6 @@
 			(project ""
 				(path "/b263079f-79c0-4374-963a-f897357b3976"
 					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 248.92 158.75 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "de02387a-2564-4665-b929-5a2f6eb64d6f")
-		(property "Reference" "#PWR042"
-			(at 248.92 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 248.92 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 248.92 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 248.92 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a2a57ec2-1dcd-4594-9e95-b5e8caf636c9")
-		)
-		(instances
-			(project "BravaController"
-				(path "/b263079f-79c0-4374-963a-f897357b3976"
-					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -20341,6 +21220,73 @@
 			(project "BravaController"
 				(path "/b263079f-79c0-4374-963a-f897357b3976"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 247.65 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed3d3319-8477-41b8-8363-f13e54acb6a6")
+		(property "Reference" "#PWR073"
+			(at 247.65 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 247.65 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 247.65 265.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 265.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 247.65 265.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fb475169-cae9-4e8c-9bb3-302c55badefe")
+		)
+		(instances
+			(project "BravaController"
+				(path "/b263079f-79c0-4374-963a-f897357b3976"
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
