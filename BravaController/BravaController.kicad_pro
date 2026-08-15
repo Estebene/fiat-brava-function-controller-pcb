@@ -3,6 +3,8 @@
     "3dviewports": [],
     "design_settings": {
       "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
         "apply_defaults_to_fp_fields": false,
         "apply_defaults_to_fp_shapes": false,
         "apply_defaults_to_fp_text": false,
@@ -60,30 +62,6 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|153125000|97352500|0cb83982-2ed0-47dc-b20f-a13f4d11e754|9324fc20-c0e2-4e8f-ac21-6c73bf3d8e5f",
-          ""
-        ],
-        [
-          "clearance|154825000|97352500|9324fc20-c0e2-4e8f-ac21-6c73bf3d8e5f|ccf76f4f-9749-450c-80b8-0c5ceccba8a0",
-          ""
-        ],
-        [
-          "clearance|156525000|97352500|ccf76f4f-9749-450c-80b8-0c5ceccba8a0|e6b23de5-eabe-45b1-af98-43d81bd7b585",
-          ""
-        ],
-        [
-          "clearance|158225000|97352500|e6b23de5-eabe-45b1-af98-43d81bd7b585|5e3ea6bb-6af1-4cb5-9468-89ce4810f416",
-          ""
-        ],
-        [
-          "silk_over_copper|139255243|83917774|c2b80a81-4d98-4f1e-b2e0-b8c68ebd06be|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "silk_over_copper|140964581|83723174|cd2a4c0e-72be-4e5d-b242-57d000987b2c|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
           "solder_mask_bridge|168500000|95640000|58f9089e-fb3d-4dbd-b61d-ba704e4df10f|8e7a6a6b-e49f-4b43-a0c8-4e89e41e4ece",
           ""
         ],
@@ -126,62 +104,6 @@
         [
           "solder_mask_bridge|173600000|96990000|7b752d5c-f685-4e3e-8a88-4472b6004dc2|a77be900-bea1-46c3-a181-a3bb770f96d9",
           ""
-        ],
-        [
-          "solder_mask_bridge|183450000|95640000|60beab11-b6b0-49fc-9475-c709a3e6dac7|6f9ebe43-f1d0-4439-a6e4-8d4312634afa",
-          ""
-        ],
-        [
-          "solder_mask_bridge|183450000|96990000|8941dfb5-b9c4-484c-be85-d60e83c6183a|88fb5873-e87e-47da-b49f-158b04b33471",
-          ""
-        ],
-        [
-          "solder_mask_bridge|184300000|95640000|6f9ebe43-f1d0-4439-a6e4-8d4312634afa|1f663537-55cf-4b25-911a-e73e8cff7ffe",
-          ""
-        ],
-        [
-          "solder_mask_bridge|184300000|96990000|ff086ba2-5554-4013-a3eb-c29348ab69bd|8941dfb5-b9c4-484c-be85-d60e83c6183a",
-          ""
-        ],
-        [
-          "solder_mask_bridge|185150000|95640000|1f663537-55cf-4b25-911a-e73e8cff7ffe|d1c85336-5da3-474b-aa3c-d966fb6a3cf3",
-          ""
-        ],
-        [
-          "solder_mask_bridge|185150000|96990000|afcce718-42fd-4bbd-8c6e-e80fa544382e|ff086ba2-5554-4013-a3eb-c29348ab69bd",
-          ""
-        ],
-        [
-          "solder_mask_bridge|186000000|95640000|d1c85336-5da3-474b-aa3c-d966fb6a3cf3|74359f47-468b-491f-ba5c-db0193c9057a",
-          ""
-        ],
-        [
-          "solder_mask_bridge|186000000|96990000|4dada2c2-4ff6-4e01-b5db-a847d7e2c838|afcce718-42fd-4bbd-8c6e-e80fa544382e",
-          ""
-        ],
-        [
-          "solder_mask_bridge|186850000|95640000|74359f47-468b-491f-ba5c-db0193c9057a|c5a30bf9-6917-4431-8752-d48a52d0bc86",
-          ""
-        ],
-        [
-          "solder_mask_bridge|186850000|96990000|ed7e86fc-8a10-4326-b2b9-0e9f82d2f600|4dada2c2-4ff6-4e01-b5db-a847d7e2c838",
-          ""
-        ],
-        [
-          "solder_mask_bridge|187700000|95640000|c5a30bf9-6917-4431-8752-d48a52d0bc86|92952763-cadd-4279-81e9-20984846515c",
-          ""
-        ],
-        [
-          "solder_mask_bridge|187700000|96990000|9766c489-d59d-4213-9c77-06d7b1d15dc5|ed7e86fc-8a10-4326-b2b9-0e9f82d2f600",
-          ""
-        ],
-        [
-          "solder_mask_bridge|188550000|95640000|92952763-cadd-4279-81e9-20984846515c|096d22af-4b36-4aa3-8d6f-d092112502ce",
-          ""
-        ],
-        [
-          "solder_mask_bridge|188550000|96990000|b2382b18-b02b-45a1-bbac-0017e74200a8|9766c489-d59d-4213-9c77-06d7b1d15dc5",
-          ""
         ]
       ],
       "meta": {
@@ -202,6 +124,7 @@
         "extra_footprint": "warning",
         "footprint": "error",
         "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
@@ -219,6 +142,7 @@
         "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
         "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
@@ -238,9 +162,12 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
@@ -355,17 +282,28 @@
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
+      "bom_rev": "",
       "dist": "",
       "distpn": "",
       "internal_id": "",
       "mfg": "",
-      "mpn": ""
+      "mpn": "",
+      "sch_revision": "V1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
     "viewports": []
   },
   "boards": [],
+  "component_class_settings": {
+    "assignments": [],
+    "meta": {
+      "version": 0
+    },
+    "sheet_component_classes": {
+      "enabled": false
+    }
+  },
   "cvpcb": {
     "equivalence_files": []
   },
@@ -555,11 +493,14 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
+      "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
       "global_label_dangling": "warning",
+      "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
@@ -582,8 +523,10 @@
       "similar_power": "warning",
       "simulation_model_issue": "ignore",
       "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -613,13 +556,14 @@
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
+        "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       }
     ],
     "meta": {
-      "version": 4
+      "version": 5
     },
     "net_colors": null,
     "netclass_assignments": null,
@@ -641,6 +585,10 @@
   },
   "schematic": {
     "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
@@ -838,6 +786,7 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
+    "bus_aliases": {},
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -845,6 +794,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
+      "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -868,6 +818,7 @@
     "net_format_name": "",
     "page_layout_descr_file": "",
     "plot_directory": "",
+    "reuse_designators": true,
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
@@ -876,13 +827,28 @@
     "spice_save_all_dissipations": false,
     "spice_save_all_voltages": false,
     "subpart_first_id": 65,
-    "subpart_id_separator": 0
+    "subpart_id_separator": 0,
+    "top_level_sheets": [
+      {
+        "filename": "BravaController.kicad_sch",
+        "name": "BravaController",
+        "uuid": "b263079f-79c0-4374-963a-f897357b3976"
+      }
+    ],
+    "used_designators": "U8",
+    "variants": []
   },
   "sheets": [
     [
       "b263079f-79c0-4374-963a-f897357b3976",
-      "Root"
+      "BravaController"
     ]
   ],
-  "text_variables": {}
+  "text_variables": {},
+  "tuning_profiles": {
+    "meta": {
+      "version": 0
+    },
+    "tuning_profiles_impedance_geometric": []
+  }
 }
