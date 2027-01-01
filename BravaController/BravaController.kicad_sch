@@ -6,8 +6,8 @@
   (paper "A3")
   (title_block
     (title "BravaController")
-    (date "2026-12-12")
-    (rev "3.1")
+    (date "2027-01-01")
+    (rev "3.2")
     (company "McNut Enterprises")
   )
   (lib_symbols
@@ -3760,75 +3760,77 @@
         )
       )
     )
-    (symbol "Power_Management:BTS50010-1TAD"
+    (symbol "Power_Management:BTN8982TA"
       (exclude_from_sim no)
       (in_bom yes)
       (on_board yes)
-      (property "Reference" "U"
-        (at -5.08 6.35 0)
+      (property "Reference" "Q"
+        (at 6.35 5.715 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "BTN8982TA"
+        (at 6.35 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" "Package_TO_SOT_SMD:TO-263-7_TabPin8"
+        (at -5.08 11.43 0)
+        (hide yes)
         (effects
           (font
             (size 1.27 1.27)
           )
         )
       )
-      (property "Value" "BTS50010-1TAD"
-        (at 8.89 6.35 0)
+      (property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BTN8982TA-DS-v01_00-EN.pdf?fileId=db3a30433fa9412f013fbe32289b7c17"
+        (at -1.27 0.254 0)
+        (hide yes)
         (effects
           (font
             (size 1.27 1.27)
           )
         )
       )
-      (property "Footprint" "Package_TO_SOT_SMD:TO-263-7_TabPin4"
-        (at 21.59 -7.62 0)
-        (effects
-          (font
-            (size 1.27 1.27)
-          )
-          (hide yes)
-        )
-      )
-      (property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BTS50010-1TAD-DS-v01_00-EN.pdf?fileId=5546d462576f34750157c38810ca55cd"
-        (at 0 -10.16 0)
-        (effects
-          (font
-            (size 1.27 1.27)
-          )
-          (hide yes)
-        )
-      )
-      (property "Description" "Smart High-Side Power Switch, PROFET, Single, 1mOhm, 40A, 18V, TO-263-7"
+      (property "Description" "High Current PN Half Bridge, TO-263-7"
         (at 0 0 0)
+        (hide yes)
         (effects
           (font
             (size 1.27 1.27)
           )
-          (hide yes)
         )
       )
-      (property "ki_keywords" "BTS50010 PROFET"
+      (property "ki_keywords" "half bridge for motor drive applications"
         (at 0 0 0)
+        (hide yes)
         (effects
           (font
             (size 1.27 1.27)
           )
-          (hide yes)
         )
       )
-      (property "ki_fp_filters" "TO*263*TabPin4*"
+      (property "ki_fp_filters" "TO*263*TabPin8*"
         (at 0 0 0)
+        (hide yes)
         (effects
           (font
             (size 1.27 1.27)
           )
-          (hide yes)
         )
       )
-      (symbol "BTS50010-1TAD_0_1"
+      (symbol "BTN8982TA_0_1"
         (rectangle
-          (start -5.08 5.08)
-          (end 5.08 -5.08)
+          (start -5.08 7.62)
+          (end 5.08 -7.62)
           (stroke
             (width 0.254)
             (type default)
@@ -3837,8 +3839,463 @@
             (type background)
           )
         )
+        (polyline
+          (pts
+            (xy -5.08 6.35) (xy -0.762 6.35) (xy -0.762 -6.35) (xy -5.08 -6.35)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.254 2.159) (xy -0.762 2.159)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.254 -5.969) (xy -0.762 -5.969)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 2.286) (xy 2.54 -2.286)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 0) (xy 5.08 0)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 -5.842) (xy 2.54 -7.62) (xy 2.54 -6.858)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
       )
-      (symbol "BTS50010-1TAD_1_1"
+      (symbol "BTN8982TA_1_0"
+        (text "Ctrl"
+          (at -2.54 0 900)
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+      )
+      (symbol "BTN8982TA_1_1"
+        (polyline
+          (pts
+            (xy 0.254 5.969) (xy 0.254 2.159) (xy 0.254 2.159)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.254 -2.159) (xy 0.254 -5.969) (xy 0.254 -5.969)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 6.35) (xy 0.762 5.334)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 5.842) (xy 2.54 5.842)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 4.572) (xy 0.762 3.556)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 4.064) (xy 2.54 4.064)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 2.794) (xy 0.762 1.778)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 2.286) (xy 2.54 2.286)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 -1.778) (xy 0.762 -2.794)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 -2.286) (xy 2.54 -2.286)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 -3.556) (xy 0.762 -4.572)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 -4.064) (xy 2.54 -4.064)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 -5.334) (xy 0.762 -6.35)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 -5.842) (xy 2.54 -5.842)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 1.016 -4.064) (xy 2.032 -3.683) (xy 2.032 -4.445) (xy 1.016 -4.064)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.159 4.064) (xy 1.143 3.683) (xy 1.143 4.445) (xy 2.159 4.064)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 7.62) (xy 2.54 5.842)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 2.54 5.842)
+          (radius 0.2794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 4.064) (xy 2.54 5.842)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 2.286) (xy 3.302 2.286) (xy 3.302 5.842) (xy 2.54 5.842)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 2.54 2.286)
+          (radius 0.2794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (circle
+          (center 2.54 0)
+          (radius 0.2794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (circle
+          (center 2.54 -2.286)
+          (radius 0.2794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 -5.842) (xy 2.54 -4.064)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 -5.842) (xy 3.302 -5.842) (xy 3.302 -2.286) (xy 2.54 -2.286)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 2.54 -5.842)
+          (radius 0.2794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.794 4.572) (xy 2.921 4.445) (xy 3.683 4.445) (xy 3.81 4.318)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.794 -3.556) (xy 2.921 -3.683) (xy 3.683 -3.683) (xy 3.81 -3.81)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 3.302 4.445) (xy 2.921 3.81) (xy 3.683 3.81) (xy 3.302 4.445)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 3.302 -3.683) (xy 2.921 -4.318) (xy 3.683 -4.318) (xy 3.302 -3.683)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (pin power_in line
+          (at 2.54 -10.16 90)
+          (length 2.54)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
         (pin input line
           (at -7.62 2.54 0)
           (length 2.54)
@@ -3857,10 +4314,10 @@
             )
           )
         )
-        (pin output line
-          (at -7.62 -2.54 0)
+        (pin input line
+          (at -7.62 5.08 0)
           (length 2.54)
-          (name "IS"
+          (name "INH"
             (effects
               (font
                 (size 1.27 1.27)
@@ -3875,10 +4332,11 @@
             )
           )
         )
-        (pin power_in line
-          (at 0 7.62 270)
+        (pin passive line
+          (at 7.62 0 180)
           (length 2.54)
-          (name "Vbb"
+          (hide yes)
+          (name ""
             (effects
               (font
                 (size 1.27 1.27)
@@ -3893,28 +4351,10 @@
             )
           )
         )
-        (pin power_in line
-          (at 0 -7.62 90)
+        (pin input line
+          (at -7.62 -5.08 0)
           (length 2.54)
-          (name "GND"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-          (number "1"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at 7.62 0 180)
-          (length 2.54)
-          (name "OUT"
+          (name "SR"
             (effects
               (font
                 (size 1.27 1.27)
@@ -3929,11 +4369,10 @@
             )
           )
         )
-        (pin passive line
-          (at 7.62 0 180)
+        (pin output line
+          (at -7.62 -2.54 0)
           (length 2.54)
-          (hide yes)
-          (name "OUT"
+          (name "IS"
             (effects
               (font
                 (size 1.27 1.27)
@@ -3948,11 +4387,10 @@
             )
           )
         )
-        (pin passive line
-          (at 7.62 0 180)
+        (pin power_in line
+          (at 2.54 10.16 270)
           (length 2.54)
-          (hide yes)
-          (name "OUT"
+          (name ""
             (effects
               (font
                 (size 1.27 1.27)
@@ -3967,7 +4405,26 @@
             )
           )
         )
+        (pin passive line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
       )
+      (embedded_fonts no)
     )
     (symbol "Regulator_Linear:AMS1117-3.3"
       (exclude_from_sim no)
@@ -6329,7 +6786,7 @@
     )
     (uuid "90acb632-dbb7-55e2-9b15-91ec47b23357")
   )
-  (text "12V TVS CLAMP + HIGH-SIDE FAN DRIVER"
+  (text "12V TVS CLAMP + FAN HALF-BRIDGE (20-25kHz)"
     (exclude_from_sim no)
     (at 77.47 29.21 0)
     (effects
@@ -6591,7 +7048,7 @@
     )
     (uuid "1486d94f-ef2f-5c4b-a4e9-963f8265b199")
   )
-  (text "DESIGN NOTES - REV 3.1"
+  (text "DESIGN NOTES - REV 3.2"
     (exclude_from_sim no)
     (at 195.58 208.28 0)
     (effects
@@ -6668,7 +7125,7 @@
     )
     (uuid "28b65776-075a-51ca-9c50-f553d796c8a0")
   )
-  (text "7. C8/C9: 22uF 1206 16V for U1. C13/C15: low-ESR."
+  (text "7. C13/C18/C19: low-ESR hybrids, carry fan PWM ripple."
     (exclude_from_sim no)
     (at 195.58 243.84 0)
     (effects
@@ -6723,7 +7180,7 @@
     )
     (uuid "a5818aa8-0691-5138-b4ce-1fdce0df9817")
   )
-  (text "12. Fan loop: U3, C3, D3 tight to J7 pins 1-3."
+  (text "12. U3: FAN_EN high = run, low = off. Keep C4 tight to U3."
     (exclude_from_sim no)
     (at 195.58 269.24 0)
     (effects
@@ -6759,12 +7216,6 @@
     (uuid "dfd62967-198b-5917-9bec-a19f382a6ee1")
   )
   (junction
-    (at 110.49 86.36)
-    (diameter 0)
-    (color 0 0 0 0)
-    (uuid "60c3f4a3-7466-5560-86d1-adc232c07da4")
-  )
-  (junction
     (at 321.31 212.09)
     (diameter 0)
     (color 0 0 0 0)
@@ -6793,10 +7244,6 @@
   (no_connect
     (at 39.37 189.23)
     (uuid "4e74b994-f853-568b-9dae-273bc6db50a5")
-  )
-  (no_connect
-    (at 118.11 77.47)
-    (uuid "63464d06-be40-5b46-8327-68718c33285f")
   )
   (no_connect
     (at 162.56 241.3)
@@ -6837,10 +7284,6 @@
   (no_connect
     (at 210.82 151.13)
     (uuid "e31e1762-0c7c-554d-bfca-4f6ff6c3b812")
-  )
-  (no_connect
-    (at 190.5 148.59)
-    (uuid "45ccf50b-b73d-5896-ac98-ea3904dcf0bf")
   )
   (no_connect
     (at 190.5 153.67)
@@ -6969,17 +7412,6 @@
       (type default)
     )
     (uuid "e2aa81a2-018c-5249-8f7c-ac023b0def22")
-  )
-  (wire
-    (pts
-      (xy 110.49 67.31)
-      (xy 110.49 63.5)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "17b86eb7-49a5-5c40-a453-bc9a8d08759b")
   )
   (wire
     (pts
@@ -7445,17 +7877,6 @@
   )
   (wire
     (pts
-      (xy 99.06 74.93)
-      (xy 99.06 71.12)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "b109dd8c-3638-5cda-9609-869d2791682b")
-  )
-  (wire
-    (pts
       (xy 332.74 26.67)
       (xy 328.93 26.67)
     )
@@ -7467,39 +7888,6 @@
   )
   (wire
     (pts
-      (xy 102.87 74.93)
-      (xy 99.06 74.93)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "cf7b18ea-9241-5eff-bc6f-43e9b45a8e75")
-  )
-  (wire
-    (pts
-      (xy 102.87 74.93)
-      (xy 99.06 74.93)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "b5c2a8a2-33ce-528a-a749-c663405b395f")
-  )
-  (wire
-    (pts
-      (xy 102.87 74.93)
-      (xy 99.06 74.93)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "10fbf739-6308-53e8-a2a7-d9c0e23878e4")
-  )
-  (wire
-    (pts
       (xy 144.78 78.74)
       (xy 144.78 74.93)
     )
@@ -7508,17 +7896,6 @@
       (type default)
     )
     (uuid "173aa566-96ec-565c-92d9-591078693d2b")
-  )
-  (wire
-    (pts
-      (xy 138.43 72.39)
-      (xy 142.24 72.39)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "8b8485c1-3aef-5b7e-ab8a-4bef880d536e")
   )
   (wire
     (pts
@@ -7706,17 +8083,6 @@
       (type default)
     )
     (uuid "6dc8a26c-30a1-5a56-90ab-72c5765172d7")
-  )
-  (wire
-    (pts
-      (xy 99.06 82.55)
-      (xy 99.06 85.09)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "03057d0a-c36d-583b-aa2b-2553a62b93b1")
   )
   (wire
     (pts
@@ -8058,17 +8424,6 @@
       (type default)
     )
     (uuid "97237085-10ae-562d-b247-dea0abea2a8a")
-  )
-  (wire
-    (pts
-      (xy 110.49 95.25)
-      (xy 110.49 97.79)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "511129ef-da7b-5560-b4b3-aad57ffd833c")
   )
   (wire
     (pts
@@ -8776,94 +9131,6 @@
   )
   (wire
     (pts
-      (xy 129.54 78.74)
-      (xy 129.54 74.93)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "78206d2b-cdb3-5014-9624-65952a428485")
-  )
-  (wire
-    (pts
-      (xy 130.81 72.39)
-      (xy 127 72.39)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "c601e0e0-b8fc-5341-89a0-7d4076d144aa")
-  )
-  (wire
-    (pts
-      (xy 118.11 72.39)
-      (xy 121.92 72.39)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "6d214cb6-ae3b-5f97-a826-937e7c1c4fa5")
-  )
-  (wire
-    (pts
-      (xy 110.49 82.55)
-      (xy 110.49 86.36)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "1c5dc3d4-15a9-555a-aabf-49b9c57c2e74")
-  )
-  (wire
-    (pts
-      (xy 110.49 86.36)
-      (xy 113.03 86.36)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "b6fd298c-a5d7-5a44-9dbb-f6cdb8e2197b")
-  )
-  (wire
-    (pts
-      (xy 113.03 86.36)
-      (xy 113.03 83.82)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "e02ef885-1c05-5b65-84d0-b7e177a3bad3")
-  )
-  (wire
-    (pts
-      (xy 110.49 87.63)
-      (xy 110.49 83.82)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "d4293cc4-0d2a-5e32-94c5-ed5c41fcf85e")
-  )
-  (wire
-    (pts
-      (xy 129.54 86.36)
-      (xy 129.54 90.17)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "c5eb20a7-6db9-5969-ae54-226fce6a9a2e")
-  )
-  (wire
-    (pts
       (xy 144.78 86.36)
       (xy 144.78 90.17)
     )
@@ -9402,17 +9669,6 @@
     (uuid "3bce9d48-cd86-5bad-ad80-d1af7e30ca10")
   )
   (label "+12V"
-    (at 110.49 63.5 90)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify left bottom)
-    )
-    (uuid "92ec30ec-06cf-505f-b357-ad3fbf0b8421")
-  )
-  (label "+12V"
     (at 186.69 45.72 180)
     (fields_autoplaced yes)
     (effects
@@ -9798,17 +10054,6 @@
     (uuid "0ef399e9-2ea0-530c-a257-402a03f5d8d3")
   )
   (label "FAN_OUT"
-    (at 99.06 71.12 90)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify left bottom)
-    )
-    (uuid "705e9b8f-0014-59a7-8140-780719494b72")
-  )
-  (label "FAN_OUT"
     (at 328.93 26.67 180)
     (fields_autoplaced yes)
     (effects
@@ -9818,39 +10063,6 @@
       (justify right bottom)
     )
     (uuid "88543680-48d8-5c4c-bf99-dab09d7635a3")
-  )
-  (label "FAN_OUT"
-    (at 99.06 74.93 180)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify right bottom)
-    )
-    (uuid "4814d815-bb33-5e2a-9676-cf12f369a068")
-  )
-  (label "FAN_OUT"
-    (at 99.06 74.93 180)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify right bottom)
-    )
-    (uuid "c00e7309-71c8-552c-a2c7-f934e014dc9f")
-  )
-  (label "FAN_OUT"
-    (at 99.06 74.93 180)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify right bottom)
-    )
-    (uuid "4226025b-89d3-58ca-b7f0-049802fb7366")
   )
   (label "FAN_PWM"
     (at 144.78 74.93 90)
@@ -9862,17 +10074,6 @@
       (justify left bottom)
     )
     (uuid "f3f67f2f-accf-5475-8107-851e17d349fe")
-  )
-  (label "FAN_PWM"
-    (at 142.24 72.39 0)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify left bottom)
-    )
-    (uuid "6c60016c-7063-50ea-8688-4ab665312a4f")
   )
   (label "FAN_PWM"
     (at 186.69 151.13 180)
@@ -10071,72 +10272,6 @@
       (justify left bottom)
     )
     (uuid "2ff7ff16-012d-5a29-a332-4a318ffa8217")
-  )
-  (label "Net-(C4-Pad1)"
-    (at 129.54 74.93 90)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify left bottom)
-    )
-    (uuid "157c505f-4338-5bf3-9a0f-cda2a19d8f6f")
-  )
-  (label "Net-(C4-Pad1)"
-    (at 127 72.39 180)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify right bottom)
-    )
-    (uuid "baab78fc-d713-557e-9beb-d24485251aec")
-  )
-  (label "Net-(C4-Pad1)"
-    (at 121.92 72.39 0)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify left bottom)
-    )
-    (uuid "d833295d-ff22-5f41-a638-f44ad68b60b3")
-  )
-  (label "Net-(C4-Pad2)"
-    (at 110.49 86.36 270)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify left bottom)
-    )
-    (uuid "7b70b7c3-ffde-5ab1-a38b-fa07525f46e5")
-  )
-  (label "Net-(C4-Pad2)"
-    (at 110.49 83.82 90)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify left bottom)
-    )
-    (uuid "85eb04b1-baa7-5ecc-83b6-24646d925d54")
-  )
-  (label "Net-(C4-Pad2)"
-    (at 129.54 90.17 270)
-    (fields_autoplaced yes)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify left bottom)
-    )
-    (uuid "252e525b-160c-5d34-97bc-f47e1ca648a0")
   )
   (label "Net-(D5-Pad1)"
     (at 144.78 90.17 270)
@@ -10712,65 +10847,6 @@
     )
   )
   (symbol
-    (lib_id "Device:C_Polarized")
-    (at 168.91 81.28 0)
-    (unit 1)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (uuid "8f9a592a-6709-5ee2-9824-9e9c8cc1e0a8")
-    (property "Reference" "C13"
-      (at 168.91 76.962 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Value" "470u/50V"
-      (at 168.91 83.82 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Footprint" "Capacitor_SMD:CP_Elec_16x17.5"
-      (at 168.91 81.28 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Datasheet" "~"
-      (at 168.91 81.28 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid "5bb65092-5ee3-5ce8-be17-ba8bbc614884")
-    )
-    (pin "2"
-      (uuid "ead2b6c6-3ecb-5bd7-b0ad-c5cdbb50e4a0")
-    )
-    (instances
-      (project "BravaController"
-        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
-          (reference "C13")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
     (lib_id "Device:C")
     (at 185.42 81.28 0)
     (unit 1)
@@ -11070,144 +11146,6 @@
       (project "BravaController"
         (path "/fc52150a-6528-5979-8925-9d89cad366cf"
           (reference "C3")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
-    (lib_id "Device:C")
-    (at 129.54 82.55 0)
-    (mirror y)
-    (unit 1)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (uuid "2368bd9c-ec47-517d-b266-71d0b2cd29d7")
-    (property "Reference" "C4"
-      (at 129.54 80.264 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Value" "150n"
-      (at 129.54 84.836 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-      (at 129.54 82.55 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Datasheet" "~"
-      (at 129.54 82.55 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Description" "Unpolarized capacitor"
-      (at 129.54 82.55 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid "40f4b340-6737-5bf4-868d-df22f2c48cec")
-    )
-    (pin "2"
-      (uuid "2b97a120-7c25-5448-ab9f-09c71faab681")
-    )
-    (instances
-      (project "BravaController"
-        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
-          (reference "C4")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
-    (lib_id "Device:C")
-    (at 99.06 78.74 0)
-    (mirror y)
-    (unit 1)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (uuid "362994b0-b215-54dc-8207-4056cc5d1f45")
-    (property "Reference" "C5"
-      (at 99.06 76.454 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Value" "10n"
-      (at 99.06 81.026 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-      (at 99.06 78.74 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Datasheet" "~"
-      (at 99.06 78.74 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Description" "Unpolarized capacitor"
-      (at 99.06 78.74 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid "bea76ea2-9603-52ee-a3a2-b08e7be7a697")
-    )
-    (pin "2"
-      (uuid "170cd032-7234-5175-b52d-e935eaaaa27a")
-    )
-    (instances
-      (project "BravaController"
-        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
-          (reference "C5")
           (unit 1)
         )
       )
@@ -13786,144 +13724,6 @@
   )
   (symbol
     (lib_id "Device:R")
-    (at 110.49 91.44 0)
-    (mirror y)
-    (unit 1)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (uuid "128f3d19-0466-5b27-b5e6-7a3a63405aef")
-    (property "Reference" "R14"
-      (at 110.49 87.376 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Value" "4"
-      (at 110.49 95.504 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-      (at 110.49 91.44 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Datasheet" "~"
-      (at 110.49 91.44 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Description" "Resistor"
-      (at 110.49 91.44 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid "03b2ec3a-607c-5a20-83cd-c3bd1876436a")
-    )
-    (pin "2"
-      (uuid "a8626300-10fb-596d-a0e7-659f8345700f")
-    )
-    (instances
-      (project "BravaController"
-        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
-          (reference "R14")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
-    (lib_id "Device:R")
-    (at 134.62 72.39 270)
-    (mirror x)
-    (unit 1)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (uuid "c52459c5-bb77-58bd-8fb2-ff4905898d5b")
-    (property "Reference" "R15"
-      (at 134.62 69.85 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Value" "4.7k"
-      (at 134.62 74.93 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-      (at 134.62 72.39 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Datasheet" "~"
-      (at 134.62 72.39 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Description" "Resistor"
-      (at 134.62 72.39 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid "d2f04ad5-4199-57a1-a712-ff1d79599b76")
-    )
-    (pin "2"
-      (uuid "6426a136-5408-56bf-8470-2ea5ae2bbbdc")
-    )
-    (instances
-      (project "BravaController"
-        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
-          (reference "R15")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
-    (lib_id "Device:R")
     (at 144.78 92.71 0)
     (mirror y)
     (unit 1)
@@ -15082,90 +14882,6 @@
     )
   )
   (symbol
-    (lib_id "Power_Management:BTS50010-1TAD")
-    (at 110.49 74.93 0)
-    (mirror y)
-    (unit 1)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (uuid "92d30c86-f56c-5a94-a6fa-d8fcaae10f0b")
-    (property "Reference" "U3"
-      (at 110.49 68.326 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Value" "BTS50010-1TAD"
-      (at 110.49 81.534 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Footprint" "Package_TO_SOT_SMD:TO-263-7_TabPin4"
-      (at 110.49 74.93 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BTS50010-1TAD-DS-v01_00-EN.pdf?fileId=5546d462576f34750157c38810ca55cd"
-      (at 110.49 74.93 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Description" "Smart High-Side Power Switch, PROFET, Single, 1mOhm, 40A, 18V, TO-263-7"
-      (at 110.49 74.93 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (pin "2"
-      (uuid "e6ae21f6-c253-5530-8139-b04a1a25bb3c")
-    )
-    (pin "3"
-      (uuid "dcbc56e6-edd4-5366-849e-eab4886848ba")
-    )
-    (pin "4"
-      (uuid "8686cfa3-2c76-5b79-9bfa-8764d35698e6")
-    )
-    (pin "1"
-      (uuid "122c1d67-2abe-5fb0-a3d0-565d313e3994")
-    )
-    (pin "5"
-      (uuid "d76ae450-cfb9-5f4f-b228-de46cc5988bd")
-    )
-    (pin "6"
-      (uuid "37182482-e2ee-542a-b35a-f414ce9f0b4c")
-    )
-    (pin "7"
-      (uuid "b4826f87-a08b-5c30-9440-21663ce09767")
-    )
-    (instances
-      (project "BravaController"
-        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
-          (reference "U3")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
     (lib_id "Driver_FET:TC4427xOA")
     (at 154.94 241.3 0)
     (mirror y)
@@ -16031,63 +15747,6 @@
       (project "BravaController"
         (path "/fc52150a-6528-5979-8925-9d89cad366cf"
           (reference "#PWR04")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
-    (lib_id "power:GND")
-    (at 99.06 85.09 0)
-    (unit 1)
-    (exclude_from_sim no)
-    (in_bom no)
-    (on_board no)
-    (dnp no)
-    (fields_autoplaced yes)
-    (uuid "e6f6a500-ee2c-5ad4-bd1d-6493a09dc2c7")
-    (property "Reference" "#PWR05"
-      (at 99.06 83.566 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Value" "GND"
-      (at 99.06 89.154 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Footprint" ""
-      (at 99.06 85.09 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Datasheet" "~"
-      (at 99.06 85.09 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid "b5ed4afd-30e3-541a-b7e1-c41270a8b51c")
-    )
-    (instances
-      (project "BravaController"
-        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
-          (reference "#PWR05")
           (unit 1)
         )
       )
@@ -17399,63 +17058,6 @@
       (project "BravaController"
         (path "/fc52150a-6528-5979-8925-9d89cad366cf"
           (reference "#PWR28")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
-    (lib_id "power:GND")
-    (at 110.49 97.79 0)
-    (unit 1)
-    (exclude_from_sim no)
-    (in_bom no)
-    (on_board no)
-    (dnp no)
-    (fields_autoplaced yes)
-    (uuid "ef411828-4c1d-5363-a629-4ab8ae7d77c3")
-    (property "Reference" "#PWR29"
-      (at 110.49 96.266 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Value" "GND"
-      (at 110.49 101.854 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Footprint" ""
-      (at 110.49 97.79 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Datasheet" "~"
-      (at 110.49 97.79 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid "c9443678-2b21-53ef-a0fd-05b8a23d9c52")
-    )
-    (instances
-      (project "BravaController"
-        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
-          (reference "#PWR29")
           (unit 1)
         )
       )
@@ -19059,63 +18661,6 @@
   )
   (symbol
     (lib_id "power:PWR_FLAG")
-    (at 113.03 83.82 0)
-    (unit 1)
-    (exclude_from_sim no)
-    (in_bom no)
-    (on_board no)
-    (dnp no)
-    (fields_autoplaced yes)
-    (uuid "f4b25b22-d2c4-52bb-b385-c2b6db7d3a2f")
-    (property "Reference" "#FLG05"
-      (at 113.03 79.756 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Value" "PWR_FLAG"
-      (at 113.03 78.74 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Footprint" ""
-      (at 113.03 83.82 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (property "Datasheet" "~"
-      (at 113.03 83.82 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid "d64d51ab-27eb-5eca-9380-93c02f1f73ce")
-    )
-    (instances
-      (project "BravaController"
-        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
-          (reference "#FLG05")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
-    (lib_id "power:PWR_FLAG")
     (at 318.77 209.55 0)
     (unit 1)
     (exclude_from_sim no)
@@ -19170,6 +18715,1417 @@
         )
       )
     )
+  )
+  (symbol
+    (lib_id "Power_Management:BTN8982TA")
+    (at 118.11 80.01 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "55ee7cac-4dc3-4653-9f6c-d0de2602b6ac")
+    (property "Reference" "U3"
+      (at 124.46 70.485 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "BTN8982TA"
+      (at 128.27 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_SMD:TO-263-7_TabPin8"
+      (at 118.11 80.01 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BTN8982TA-DS-v01_00-EN.pdf?fileId=db3a30433fa9412f013fbe32289b7c17"
+      (at 118.11 80.01 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "High Current PN Half Bridge, TO-263-7"
+      (at 118.11 80.01 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "2"
+      (uuid "2a4249c9-b398-4ca3-9ce5-68e257af5a8e")
+    )
+    (pin "3"
+      (uuid "d3616e61-43d5-4c33-91c8-c56aa61e60bc")
+    )
+    (pin "4"
+      (uuid "906bcb88-8dd3-45c9-97f8-926cdb677425")
+    )
+    (pin "1"
+      (uuid "21b26eb6-5020-447c-a831-b5644f4e9047")
+    )
+    (pin "5"
+      (uuid "c5c90632-be62-406c-be0f-61e6a083d48a")
+    )
+    (pin "6"
+      (uuid "40813bc7-8f6f-4732-88ac-ca73b979a876")
+    )
+    (pin "7"
+      (uuid "6f352f71-25a9-40f1-93c2-6e4a005f1c95")
+    )
+    (pin "8"
+      (uuid "63564871-9f59-4955-a930-3ccd2ba1c11e")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "U3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 120.65 69.85)
+      (xy 120.65 66.04)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "085c7b1f-486f-4fc6-8928-2fcb110d2e52")
+  )
+  (label "+12V"
+    (at 120.65 66.04 90)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid "e5132495-283d-4e6b-b931-95f6cf8e31ae")
+  )
+  (wire
+    (pts
+      (xy 120.65 90.17)
+      (xy 120.65 92.71)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "0be9104c-a09f-4c9e-80d8-1eb792c5f129")
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 120.65 92.71 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid "e2db83af-34fb-4cbb-ad3d-c4827b735f73")
+    (property "Reference" "#PWR901"
+      (at 120.65 91.186 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Value" "GND"
+      (at 120.65 96.774 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 120.65 92.71 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 120.65 92.71 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "41482c1f-2ff3-4333-8809-ab8f6f1da3cd")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "#PWR901")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (no_connect
+    (at 110.49 82.55)
+    (uuid "dbf66734-8bd9-43e6-a1e5-2d82d1fadac7")
+  )
+  (wire
+    (pts
+      (xy 125.73 80.01)
+      (xy 132.08 80.01)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "5ea28d9e-54fd-4114-866d-35d5525c72cb")
+  )
+  (label "FAN_OUT"
+    (at 127 80.01 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid "8092128f-6c09-4834-b443-d29719a6896c")
+  )
+  (wire
+    (pts
+      (xy 132.08 80.01)
+      (xy 132.08 82.55)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "4a10c40d-b8d2-4e47-91f0-3eeb9d885cee")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 132.08 86.36 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "91d53215-cb94-461b-8069-23bc52aa6e89")
+    (property "Reference" "C5"
+      (at 134.62 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "10n"
+      (at 134.62 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+      (at 132.08 86.36 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 132.08 86.36 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 132.08 86.36 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "193e2657-db12-4d19-b7e4-de2e14dc5674")
+    )
+    (pin "2"
+      (uuid "9df03f18-57d4-420b-bd83-eec23f522cff")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "C5")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 132.08 90.17)
+      (xy 132.08 92.71)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "16fd2a29-415a-4db3-a298-d321b8d96055")
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 132.08 92.71 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid "f6ccbd08-ea76-478e-8948-ba5bca1e1158")
+    (property "Reference" "#PWR902"
+      (at 132.08 91.186 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Value" "GND"
+      (at 132.08 96.774 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 132.08 92.71 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 132.08 92.71 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "7c320d55-242b-4ecf-99d1-afa0927e6a6e")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "#PWR902")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 102.87 69.85 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7cb00a23-1da8-4c71-8bff-0e39f8186f2b")
+    (property "Reference" "R18"
+      (at 102.87 67.31 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "7.5k"
+      (at 102.87 72.39 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+      (at 102.87 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 102.87 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 102.87 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "9cbadce2-1176-4c83-b1e2-661080eb53a3")
+    )
+    (pin "2"
+      (uuid "068890f2-e081-44a1-8f50-4645fa064ce7")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "R18")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 106.68 69.85)
+      (xy 110.49 69.85)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f14aed09-1379-4efa-910e-61c2989d4525")
+  )
+  (wire
+    (pts
+      (xy 110.49 69.85)
+      (xy 110.49 74.93)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "27f5e7bf-6e6b-47d3-98e5-6aa312c3728d")
+  )
+  (wire
+    (pts
+      (xy 99.06 69.85)
+      (xy 83.82 69.85)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d6fa1a0d-1e4c-4986-b30a-9a141c160848")
+  )
+  (wire
+    (pts
+      (xy 83.82 69.85)
+      (xy 83.82 71.12)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1485546a-a95c-4c2f-9df3-e3104ed3293f")
+  )
+  (label "FAN_EN"
+    (at 88.9 69.85 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid "2bc2c925-385d-4ccb-8779-2282d8061132")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 83.82 74.93 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c511c40d-13eb-49df-a0c7-e35c2b04c537")
+    (property "Reference" "R14"
+      (at 86.36 73.66 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "10k"
+      (at 86.36 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+      (at 83.82 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 83.82 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 83.82 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "d6169259-dea6-40df-be97-261eca622b10")
+    )
+    (pin "2"
+      (uuid "fbfe9863-3bd7-4408-8846-91aad95d5cc0")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "R14")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 83.82 78.74)
+      (xy 83.82 81.28)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d5e2bb80-581e-428d-9c49-860934c7c9c2")
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 83.82 81.28 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid "bca6fe6e-8fd3-4442-8990-4d7ca9c8b540")
+    (property "Reference" "#PWR903"
+      (at 83.82 79.756 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Value" "GND"
+      (at 83.82 85.344 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 83.82 81.28 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 83.82 81.28 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "53c1a60c-6a18-4a9d-9767-31a7b5f26de0")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "#PWR903")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 102.87 77.47 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bea800ec-6350-497c-aaf8-ce5ea56de114")
+    (property "Reference" "R15"
+      (at 102.87 74.93 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "7.5k"
+      (at 102.87 80.01 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+      (at 102.87 77.47 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 102.87 77.47 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 102.87 77.47 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "e47c92a0-07ea-4c86-90e5-4b825f2b397e")
+    )
+    (pin "2"
+      (uuid "75f98381-49f4-4420-ab75-bb67a650ffdb")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "R15")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 106.68 77.47)
+      (xy 110.49 77.47)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "de85d96f-79e1-4174-aa39-3cd175085308")
+  )
+  (wire
+    (pts
+      (xy 99.06 77.47)
+      (xy 97.79 77.47)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1e74e55b-9d69-40fa-b0ba-9502ec3f61a4")
+  )
+  (label "FAN_PWM"
+    (at 97.79 77.47 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid "f63490f9-2289-413f-ab58-d5566f95af4a")
+  )
+  (wire
+    (pts
+      (xy 110.49 85.09)
+      (xy 106.68 85.09)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e741dfdd-ca5a-48b4-b886-d86ae2b28995")
+  )
+  (wire
+    (pts
+      (xy 106.68 85.09)
+      (xy 106.68 86.36)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f543b683-3a78-4382-b148-ff1dcecc43c9")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 106.68 90.17 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a10d8d24-3c6c-4d31-8354-3be231cca418")
+    (property "Reference" "R17"
+      (at 109.22 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "5.1k"
+      (at 109.22 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+      (at 106.68 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 106.68 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 106.68 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "d064cdc6-2810-4ee3-a2fe-31a075e1bf4f")
+    )
+    (pin "2"
+      (uuid "090162b4-48b4-4ce1-8dd1-37f697c2e7e6")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "R17")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 106.68 93.98)
+      (xy 106.68 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "0e102978-f728-4b87-8218-4d3e78ee87f2")
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 106.68 96.52 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid "97792a3a-2837-45f8-92f3-a37173c0f5d5")
+    (property "Reference" "#PWR904"
+      (at 106.68 94.996 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Value" "GND"
+      (at 106.68 100.584 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 106.68 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 106.68 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "3c162b63-ece7-4fd3-af88-b84958809adc")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "#PWR904")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 114.3 52.07 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "997047f7-9e73-4205-9a4f-dd21eac9e813")
+    (property "Reference" "C4"
+      (at 116.84 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "10u/50V"
+      (at 116.84 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+      (at 114.3 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 114.3 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 114.3 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "7898277d-6549-4308-aa21-0dc5eff7291e")
+    )
+    (pin "2"
+      (uuid "c928a9b6-86a1-44e1-a75d-589760e7bb23")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "C4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 114.3 48.26)
+      (xy 114.3 44.45)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "4e6291be-2bd1-4398-93b4-ec6b403916b0")
+  )
+  (label "+12V"
+    (at 114.3 44.45 90)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid "e503ede5-f1a8-440d-ada3-56300bc8a141")
+  )
+  (wire
+    (pts
+      (xy 114.3 55.88)
+      (xy 114.3 58.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1cfe8ff6-6e31-46e5-825d-3bf98495030a")
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 114.3 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid "e1ed4976-5abd-4bf8-a2be-075500764171")
+    (property "Reference" "#PWR905"
+      (at 114.3 56.896 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Value" "GND"
+      (at 114.3 62.484 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 114.3 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 114.3 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "b50085a1-dbc3-41ee-85af-4b5599928147")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "#PWR905")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 129.54 52.07 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "75bb621c-7ffe-4640-a140-4b7a4f4a2ad6")
+    (property "Reference" "C18"
+      (at 132.08 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "220u/35V"
+      (at 132.08 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+      (at 129.54 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 129.54 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "4a64a2b7-f90a-4e0c-ad56-f4c870e20fc3")
+    )
+    (pin "2"
+      (uuid "1e7f2225-80d1-4a22-bf3a-490fd0fb69de")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "C18")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 129.54 48.26)
+      (xy 129.54 44.45)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "7355793c-2b1e-457b-a961-9b8a937ba919")
+  )
+  (label "+12V"
+    (at 129.54 44.45 90)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid "49bb043e-fd00-4e46-8a00-16e74423642c")
+  )
+  (wire
+    (pts
+      (xy 129.54 55.88)
+      (xy 129.54 58.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ac218fe6-1982-4157-a996-72554d79ed64")
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 129.54 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid "405cb3a0-8055-40d0-9921-f9f50fcbe9f0")
+    (property "Reference" "#PWR906"
+      (at 129.54 56.896 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Value" "GND"
+      (at 129.54 62.484 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 129.54 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 129.54 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "ae1c9d61-4fdf-4e0b-b9a7-41609414a8e4")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "#PWR906")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 144.78 52.07 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "046f950e-e69b-4326-aaba-39d5de4c42ce")
+    (property "Reference" "C19"
+      (at 147.32 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "220u/35V"
+      (at 147.32 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+      (at 144.78 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 144.78 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "47fac7eb-677c-4911-8d71-c64a89d6a7f0")
+    )
+    (pin "2"
+      (uuid "7a0795f8-2236-41f4-b4e9-4c7cefefab59")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "C19")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 144.78 48.26)
+      (xy 144.78 44.45)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "275f70bb-ac1a-4ed9-9e17-7ef393c90368")
+  )
+  (label "+12V"
+    (at 144.78 44.45 90)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid "bfa55eb9-fa6e-4bfb-a6fd-60cfc088915f")
+  )
+  (wire
+    (pts
+      (xy 144.78 55.88)
+      (xy 144.78 58.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d79d2aae-eae4-4b98-b585-e7dd54289c57")
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 144.78 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid "96d6f25b-c058-4964-86e6-9e010cca2b7b")
+    (property "Reference" "#PWR907"
+      (at 144.78 56.896 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Value" "GND"
+      (at 144.78 62.484 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 144.78 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 144.78 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "b6c9dab5-3b38-4827-aaa9-c2ee03262df7")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "#PWR907")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 168.91 81.28 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8f9a592a-6709-5ee2-9824-9e9c8cc1e0a8")
+    (property "Reference" "C13"
+      (at 171.45 80.01 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "220u/35V"
+      (at 171.45 82.55 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+      (at 168.91 81.28 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "~"
+      (at 168.91 81.28 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "5bb65092-5ee3-5ce8-be17-ba8bbc614884")
+    )
+    (pin "2"
+      (uuid "ead2b6c6-3ecb-5bd7-b0ad-c5cdbb50e4a0")
+    )
+    (instances
+      (project "BravaController"
+        (path "/fc52150a-6528-5979-8925-9d89cad366cf"
+          (reference "C13")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 190.5 148.59)
+      (xy 186.69 148.59)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "96c86556-af14-4d97-99e2-ee0af5419447")
+  )
+  (label "FAN_EN"
+    (at 186.69 148.59 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid "ba3112f3-a504-4121-96f5-5007f920bf2f")
+  )
+  (text "13. FAN_PWM: TIM3_CH4, 20-25kHz. R17 sets U3 edge speed."
+    (exclude_from_sim no)
+    (at 195.58 274.32 0)
+    (effects
+      (font
+        (size 1.524 1.524)
+      )
+      (justify left)
+    )
+    (uuid "f40ca06f-d216-4108-9c74-b226e0bb1013")
   )
   (sheet_instances
     (path "/"

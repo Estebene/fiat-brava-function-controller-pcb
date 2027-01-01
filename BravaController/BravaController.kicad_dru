@@ -1,0 +1,6 @@
+(version 1)
+# J5 (GCT USB4085) has a 0.85 mm pin pitch. Its 0.70 mm pads give the 0.15 mm
+# annular ring JLCPCB needs, which leaves 0.15 mm between neighbouring pads.
+(rule "J5 fine-pitch pads"
+  (condition "A.Type == 'Pad' && A.memberOfFootprint('J5')")
+  (constraint clearance (min 0.145mm)))
